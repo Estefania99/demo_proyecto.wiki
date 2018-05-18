@@ -5,4 +5,4 @@ Welcome to the demo_proyecto wiki!
     2. Misión 
     3. Visión
 2. Descripción de la empresa 
-    1. Planteamiento del problema    
+   1. Planteamiento del problema    
